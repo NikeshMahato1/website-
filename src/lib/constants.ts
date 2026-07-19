@@ -4,7 +4,9 @@ export const SITE = {
   tagline: "Premium Supplements For Serious Results",
   description:
     "Diet Nepal & Health Mart Supplement is Chitwan's trusted supplement store — 100% genuine protein, creatine, pre-workout, mass gainers, gym equipment and fitness accessories from top international brands.",
-  url: "https://dietnepalhealthmart.com",
+  url:
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    "https://nikeshmahato1.github.io/website-",
   phone: "+977-9800000000",
   phoneDisplay: "980-000-0000",
   whatsapp: "9779800000000",
